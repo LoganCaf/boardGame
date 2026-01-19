@@ -1,0 +1,11 @@
+*.class
+out/
+.project
+.classpath
+.settings/
+.metadata
+bin/
+lib/
+BadConfigLog.log
+*.log
+*.jar

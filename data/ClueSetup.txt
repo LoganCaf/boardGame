@@ -1,0 +1,27 @@
+// Rooms and room Cards
+Room, Master Suite, M
+Room, Library, L
+Room, Wine Cellar, C
+Room, Garden, G
+Room, Pool, P
+Room, Dining Room, D
+Room, Trophy Room, T
+Room, Arcade, A
+Room, Carriage House, H
+// other spaces on board
+Space, Unused, X
+Space, Walkway, W
+// weapons
+Weapon, Pipe
+Weapon, Pistol
+Weapon, Rope
+Weapon, Bolt Cutters
+Weapon, Dagger
+Weapon, Rock
+// players
+Player, Human, BLUE
+Player, Bill, RED
+Player, Phil, GREEN
+Player, Lucille, CYAN
+Player, Neil, PINK
+Player, Abigail, MAGENTA
